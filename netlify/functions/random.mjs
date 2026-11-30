@@ -17,3 +17,8 @@ export default async function handler() {
     }
   });
 }
+
+// Make this function handle your main site link
+export const config = {
+  path: "/"
+};
